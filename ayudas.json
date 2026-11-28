@@ -1,5 +1,38 @@
 [
     {
+        "id": "945404",
+        "titulo": "CONVOCATORIA PARA LA CONCESIÓN DE SUBVENCIONES DE AYUDA A LA MATERNIDAD 2026 EN EL MUNICIPIO DE MOROS (Zaragoza",
+        "organismo": "MOROS",
+        "ccaa": "LOCAL",
+        "mrr": false,
+        "fecha_recepcion": "2026-11-27",
+        "fecha_inicio_solicitud": null,
+        "fecha_fin_solicitud": null,
+        "url_oficial": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/945404"
+    },
+    {
+        "id": "945403",
+        "titulo": "Convocatoria de plazas de movilidad y ayudas económicas para estudiantes de la Universidad de Murcia en el marco del Programa Erasmus+ Estudios para el curso 2027/2028.",
+        "organismo": "UNIVERSIDAD DE MURCIA",
+        "ccaa": "OTROS",
+        "mrr": false,
+        "fecha_recepcion": "2026-11-27",
+        "fecha_inicio_solicitud": null,
+        "fecha_fin_solicitud": null,
+        "url_oficial": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/945403"
+    },
+    {
+        "id": "945402",
+        "titulo": "SUBVENCIÓN NOMINATIVA UNIÓN DE PROFESIONALES Y TRABAJADORES AUTÓNOMOS DE ESPAÑA (UPTA)",
+        "organismo": "DIPUTACIÓN PROV. DE BADAJOZ",
+        "ccaa": "LOCAL",
+        "mrr": false,
+        "fecha_recepcion": "2026-11-27",
+        "fecha_inicio_solicitud": null,
+        "fecha_fin_solicitud": null,
+        "url_oficial": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/945402"
+    },
+    {
         "id": "945401",
         "titulo": "CATEDRA RAFAEL DEL RIEGO DE BUEN GOBIERNO AÑO 2026",
         "organismo": "PRINCIPADO DE ASTURIAS",
