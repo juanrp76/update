@@ -1,5 +1,137 @@
 [
     {
+        "id": "947249",
+        "titulo": "SUBVENCION AFA ESCOLA SANT PERE",
+        "organismo": "MONISTROL DE MONTSERRAT",
+        "ccaa": "LOCAL",
+        "mrr": false,
+        "fecha_recepcion": "2026-12-08",
+        "fecha_inicio_solicitud": null,
+        "fecha_fin_solicitud": null,
+        "url_oficial": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/947249"
+    },
+    {
+        "id": "947248",
+        "titulo": "Convocatoria de ayudas de formación de profesorado universitario (FPU) para áreas con déficit estructural de personal acreditado, así como las correspondientes subvenciones para tasas académicas (FPU-CAIB 2027)",
+        "organismo": "ILLES BALEARS",
+        "ccaa": "AUTONOMICA",
+        "mrr": false,
+        "fecha_recepcion": "2026-12-08",
+        "fecha_inicio_solicitud": null,
+        "fecha_fin_solicitud": null,
+        "url_oficial": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/947248"
+    },
+    {
+        "id": "947247",
+        "titulo": "Convocatoria de ayudas de formación de profesorado universitario para áreas con déficit estructural de personal acreditado de medicina y enfermería (FPU-MEIN-CAIB 2027), así como las correspondientes subvenciones para tasas académicas",
+        "organismo": "ILLES BALEARS",
+        "ccaa": "AUTONOMICA",
+        "mrr": false,
+        "fecha_recepcion": "2026-12-08",
+        "fecha_inicio_solicitud": null,
+        "fecha_fin_solicitud": null,
+        "url_oficial": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/947247"
+    },
+    {
+        "id": "947246",
+        "titulo": "ASSOCIACIÓ CORAL SANT SADURNÍ",
+        "organismo": "SANT SADURNÍ D'ANOIA",
+        "ccaa": "LOCAL",
+        "mrr": false,
+        "fecha_recepcion": "2026-12-07",
+        "fecha_inicio_solicitud": null,
+        "fecha_fin_solicitud": null,
+        "url_oficial": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/947246"
+    },
+    {
+        "id": "947245",
+        "titulo": "ASSOCIACIÓ DE BARRIS SANT SADURNÍ",
+        "organismo": "SANT SADURNÍ D'ANOIA",
+        "ccaa": "LOCAL",
+        "mrr": false,
+        "fecha_recepcion": "2026-12-07",
+        "fecha_inicio_solicitud": null,
+        "fecha_fin_solicitud": null,
+        "url_oficial": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/947245"
+    },
+    {
+        "id": "947244",
+        "titulo": "BASES ESPECÍFICAS REGULADORAS Y CONVOCATORIA PARA EL OTORGAMIENTO DE SUBVENCIONES DESTINADAS A CENTROS DE SERVICIOS SOCIALES, RECEPTORES DE PERSONAS USUARIAS DEL TRANSPORTE ADAPTADO. EJERCICIO 2025",
+        "organismo": "RIPOLL",
+        "ccaa": "LOCAL",
+        "mrr": false,
+        "fecha_recepcion": "2026-12-07",
+        "fecha_inicio_solicitud": null,
+        "fecha_fin_solicitud": null,
+        "url_oficial": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/947244"
+    },
+    {
+        "id": "947243",
+        "titulo": "AMPA INTERMUNICIPAL DEL PENEDES",
+        "organismo": "SANT SADURNÍ D'ANOIA",
+        "ccaa": "LOCAL",
+        "mrr": false,
+        "fecha_recepcion": "2026-12-07",
+        "fecha_inicio_solicitud": null,
+        "fecha_fin_solicitud": null,
+        "url_oficial": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/947243"
+    },
+    {
+        "id": "947242",
+        "titulo": "ACOGIMIENTO RESIDENCIAL SAN JUAN DE DIOS",
+        "organismo": "CANARIAS",
+        "ccaa": "AUTONOMICA",
+        "mrr": false,
+        "fecha_recepcion": "2026-12-07",
+        "fecha_inicio_solicitud": null,
+        "fecha_fin_solicitud": null,
+        "url_oficial": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/947242"
+    },
+    {
+        "id": "947241",
+        "titulo": "SITUACIÓN DE LA ATENCIÓN A LA INFAN. LA ADOLESC. Y LAS FAMILIAS CANARIAS",
+        "organismo": "CANARIAS",
+        "ccaa": "AUTONOMICA",
+        "mrr": false,
+        "fecha_recepcion": "2026-12-07",
+        "fecha_inicio_solicitud": null,
+        "fecha_fin_solicitud": null,
+        "url_oficial": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/947241"
+    },
+    {
+        "id": "947240",
+        "titulo": "FORMACIÓN FAM.ADOPTANTES E INVESTIGACIÓN EN PSICOMOTRI.Y ATENCIÓN TEMPRANA",
+        "organismo": "CANARIAS",
+        "ccaa": "AUTONOMICA",
+        "mrr": false,
+        "fecha_recepcion": "2026-12-07",
+        "fecha_inicio_solicitud": null,
+        "fecha_fin_solicitud": null,
+        "url_oficial": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/947240"
+    },
+    {
+        "id": "947239",
+        "titulo": "SELECCIÓN DE PARTICIPANTES PARA PROGRAMAS INTENSIVOS COMBINADOS (BLENDED INTENSIVE PROGRAMMES/BIPS) EN OTRAS INSTITUCIONES SOCIAS DURANTE 2027 A TRAVÉS DEL PROGRAMA DE MOVILIDAD ERASMUS+ DE LA UNIVERSIDAD DE ALICANTE",
+        "organismo": "UNIVERSIDAD DE ALICANTE",
+        "ccaa": "OTROS",
+        "mrr": false,
+        "fecha_recepcion": "2026-12-07",
+        "fecha_inicio_solicitud": null,
+        "fecha_fin_solicitud": null,
+        "url_oficial": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/947239"
+    },
+    {
+        "id": "947238",
+        "titulo": "VI CONVOCATORIA DE POESÍA DE LA PLATAFORMA INTERACTUA - UNIVERSIDAD DE ALICANTE",
+        "organismo": "UNIVERSIDAD DE ALICANTE",
+        "ccaa": "OTROS",
+        "mrr": false,
+        "fecha_recepcion": "2026-12-07",
+        "fecha_inicio_solicitud": null,
+        "fecha_fin_solicitud": null,
+        "url_oficial": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/947238"
+    },
+    {
         "id": "947237",
         "titulo": "Convenio entre Generalitat, a través de Vicepresidencia Primera y Conselleria de Vivienda, Empleo, Juventud e Igualdad y Asociación de vecinos Sol d'Alacant para actuaciones en el barrio Miguel Hernández",
         "organismo": "COMUNITAT VALENCIANA",
@@ -23419,6 +23551,17 @@
         "url_oficial": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/945029"
     },
     {
+        "id": "945028",
+        "titulo": "RESOLUCIÓN por la que se concede una subvención directa a los Ayuntamientos de Onda y de Biar, para el  ejercicio 2026, destinada a la contribución a los gastos de las actividades culturales.",
+        "organismo": "COMUNITAT VALENCIANA",
+        "ccaa": "AUTONOMICA",
+        "mrr": false,
+        "fecha_recepcion": "2026-11-26",
+        "fecha_inicio_solicitud": null,
+        "fecha_fin_solicitud": null,
+        "url_oficial": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/945028"
+    },
+    {
         "id": "945027",
         "titulo": "Subvención nominativa a favor de la entidad DG Eventos, S.L., para los gastos corrientes del evento denominado Las Palmas Night Run 2026.",
         "organismo": "CABILDO INSULAR DE GRAN CANARIA",
@@ -40115,6 +40258,17 @@
         "fecha_inicio_solicitud": null,
         "fecha_fin_solicitud": null,
         "url_oficial": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/943456"
+    },
+    {
+        "id": "943455",
+        "titulo": "Convenio entre la Generalitat Valenciana y la Agencia Estatal CSIC, para instrumentar una subvención nominativa otorgada por la GVA al CSIC para la investigación en prevención de incendios forestales, ejercicio 2026.",
+        "organismo": "COMUNITAT VALENCIANA",
+        "ccaa": "AUTONOMICA",
+        "mrr": false,
+        "fecha_recepcion": "2026-11-19",
+        "fecha_inicio_solicitud": null,
+        "fecha_fin_solicitud": null,
+        "url_oficial": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/943455"
     },
     {
         "id": "943454",
@@ -170137,6 +170291,17 @@
         "url_oficial": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/931330"
     },
     {
+        "id": "931329",
+        "titulo": "PROGRAMA PARA COMBATIR LA DESPOBLACIÓN MEDIO RURAL PLAN CANARIO 2020-2025",
+        "organismo": "CANARIAS",
+        "ccaa": "AUTONOMICA",
+        "mrr": false,
+        "fecha_recepcion": "2026-09-23",
+        "fecha_inicio_solicitud": null,
+        "fecha_fin_solicitud": null,
+        "url_oficial": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/931329"
+    },
+    {
         "id": "931328",
         "titulo": "COLEGIO OFICIAL DE PSICOLOGIA DE CANTABRIA. ASISTENCIA A VICTIMAS DE DELITOS Y FORMACION EN PSICOLOGIA FORENSE",
         "organismo": "CANTABRIA",
@@ -211803,6 +211968,17 @@
         "fecha_inicio_solicitud": null,
         "fecha_fin_solicitud": null,
         "url_oficial": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/927391"
+    },
+    {
+        "id": "927390",
+        "titulo": "RESOLUCIÓN de la secretaria autonómica de Cultura y Deporte, por la que se regula y concede una subvención directa a la Asociación Profesional de Archiveros y Gestores de Documentos Valencianos para el ejercicio 2026.",
+        "organismo": "COMUNITAT VALENCIANA",
+        "ccaa": "AUTONOMICA",
+        "mrr": false,
+        "fecha_recepcion": "2026-09-02",
+        "fecha_inicio_solicitud": null,
+        "fecha_fin_solicitud": null,
+        "url_oficial": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/927390"
     },
     {
         "id": "927388",
