@@ -1,5 +1,170 @@
 [
     {
+        "id": "948275",
+        "titulo": "CONVOCATORIA Y BASES REGULADORAS DE BECAS PARA LA REALIZACIÓN DE ACTIVIDADES SOCIOEDUCATIVAS EN DÍAS NO LECTIVOS DE NAVIDAD, CURSO 2026-2027.",
+        "organismo": "ARANJUEZ",
+        "ccaa": "LOCAL",
+        "mrr": false,
+        "fecha_recepcion": "2026-12-12",
+        "fecha_inicio_solicitud": null,
+        "fecha_fin_solicitud": null,
+        "url_oficial": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/948275"
+    },
+    {
+        "id": "948274",
+        "titulo": "EXP. 9691/2026.- CONVOCATORIA PARA LA CONCESIÓN, EN RÉGIMEN DE CONCURRENCIA COMPETITIVA, DE LOS PREMIOS DEL XXVIII CERTAMEN FOTOGRAFICO \"VILLA DE ALMORADI\", ANUALIDAD 2026.",
+        "organismo": "ALMORADÍ",
+        "ccaa": "LOCAL",
+        "mrr": false,
+        "fecha_recepcion": "2026-12-12",
+        "fecha_inicio_solicitud": null,
+        "fecha_fin_solicitud": null,
+        "url_oficial": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/948274"
+    },
+    {
+        "id": "948273",
+        "titulo": "EXP. 9690/2026.- CONVOCATORIA PARA LA CONCESIÓN, EN RÉGIMEN DE CONCURRENCIA COMPETITIVA, DE LOS PREMIOS DEL XXXIII CONCURSO DE RELATO CORTO “ANTONIO SEQUEROS”, ANUALIDAD 2026.",
+        "organismo": "ALMORADÍ",
+        "ccaa": "LOCAL",
+        "mrr": false,
+        "fecha_recepcion": "2026-12-12",
+        "fecha_inicio_solicitud": null,
+        "fecha_fin_solicitud": null,
+        "url_oficial": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/948273"
+    },
+    {
+        "id": "948272",
+        "titulo": "EXP. 9687/2026.- CONVOCATORIA PARA LA CONCESIÓN, EN RÉGIMEN DE CONCURRENCIA COMPETITIVA, DE LOS PREMIOS DEL XXXVII CERTAMEN LITERARIO \"VILLA DE ALMORADÍ\", ANUALIDAD 2026.",
+        "organismo": "ALMORADÍ",
+        "ccaa": "LOCAL",
+        "mrr": false,
+        "fecha_recepcion": "2026-12-12",
+        "fecha_inicio_solicitud": null,
+        "fecha_fin_solicitud": null,
+        "url_oficial": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/948272"
+    },
+    {
+        "id": "948271",
+        "titulo": "SUBV. EXCEPCIONAL ESTADIO LA CARTUJA EFICIENCIA ENERGÉTICA",
+        "organismo": "ANDALUCÍA",
+        "ccaa": "AUTONOMICA",
+        "mrr": false,
+        "fecha_recepcion": "2026-12-11",
+        "fecha_inicio_solicitud": null,
+        "fecha_fin_solicitud": null,
+        "url_oficial": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/948271"
+    },
+    {
+        "id": "948270",
+        "titulo": "Subvención Nominativa Ruta de la Plata 2026",
+        "organismo": "ANDALUCÍA",
+        "ccaa": "AUTONOMICA",
+        "mrr": false,
+        "fecha_recepcion": "2026-12-11",
+        "fecha_inicio_solicitud": null,
+        "fecha_fin_solicitud": null,
+        "url_oficial": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/948270"
+    },
+    {
+        "id": "948269",
+        "titulo": "Subvención nominativa Ciudades Medias 2026",
+        "organismo": "ANDALUCÍA",
+        "ccaa": "AUTONOMICA",
+        "mrr": false,
+        "fecha_recepcion": "2026-12-11",
+        "fecha_inicio_solicitud": null,
+        "fecha_fin_solicitud": null,
+        "url_oficial": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/948269"
+    },
+    {
+        "id": "948268",
+        "titulo": "Subvención nominativa Ayto Málaga FYCMA 2026",
+        "organismo": "ANDALUCÍA",
+        "ccaa": "AUTONOMICA",
+        "mrr": false,
+        "fecha_recepcion": "2026-12-11",
+        "fecha_inicio_solicitud": null,
+        "fecha_fin_solicitud": null,
+        "url_oficial": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/948268"
+    },
+    {
+        "id": "948267",
+        "titulo": "CONVOCATORIA DE LOS PREMIOS DE LA RÚA DE CARNAVAL DE CASTELLDEFELS PARA EL AÑO 2027",
+        "organismo": "CASTELLDEFELS",
+        "ccaa": "LOCAL",
+        "mrr": false,
+        "fecha_recepcion": "2026-12-11",
+        "fecha_inicio_solicitud": null,
+        "fecha_fin_solicitud": null,
+        "url_oficial": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/948267"
+    },
+    {
+        "id": "948266",
+        "titulo": "SUBVENCIÓN EXCEPCIONA a la  Fundación DESCUBRE para el proyecto TRIO DE ECLIPSES 26-28",
+        "organismo": "ANDALUCÍA",
+        "ccaa": "AUTONOMICA",
+        "mrr": false,
+        "fecha_recepcion": "2026-12-11",
+        "fecha_inicio_solicitud": null,
+        "fecha_fin_solicitud": null,
+        "url_oficial": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/948266"
+    },
+    {
+        "id": "948265",
+        "titulo": "Conv. Público. Subv. Directa Excepc. NGP6. 33 VIV SANLÚCAR DE BARRAMEDA",
+        "organismo": "ANDALUCÍA",
+        "ccaa": "AUTONOMICA",
+        "mrr": true,
+        "fecha_recepcion": "2026-12-11",
+        "fecha_inicio_solicitud": null,
+        "fecha_fin_solicitud": null,
+        "url_oficial": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/948265"
+    },
+    {
+        "id": "948264",
+        "titulo": "SUBVENCIÓN NOMINATIVA 2026 SOC.AND.DIVULG.CIENCIA PARA FERIA CIENCIA",
+        "organismo": "ANDALUCÍA",
+        "ccaa": "AUTONOMICA",
+        "mrr": false,
+        "fecha_recepcion": "2026-12-11",
+        "fecha_inicio_solicitud": null,
+        "fecha_fin_solicitud": null,
+        "url_oficial": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/948264"
+    },
+    {
+        "id": "948263",
+        "titulo": "II Concurso de Decoración e Iluminación de Navidad en casas,\nestablecImIentos comerciales y núcleos 2026/2027 del Ayuntamiento de Folgoso do Courel",
+        "organismo": "FOLGOSO DO COUREL",
+        "ccaa": "LOCAL",
+        "mrr": false,
+        "fecha_recepcion": "2026-12-11",
+        "fecha_inicio_solicitud": null,
+        "fecha_fin_solicitud": null,
+        "url_oficial": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/948263"
+    },
+    {
+        "id": "948262",
+        "titulo": "Subvenciones nominativas AMPA CEIP PADRE MELCHOR y AMPA CEIP MANUEL BRU con el objeto de adeucuar el confort climático",
+        "organismo": "BENISSA",
+        "ccaa": "LOCAL",
+        "mrr": false,
+        "fecha_recepcion": "2026-12-11",
+        "fecha_inicio_solicitud": null,
+        "fecha_fin_solicitud": null,
+        "url_oficial": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/948262"
+    },
+    {
+        "id": "948261",
+        "titulo": "Subvención directa al Ayuntamiento de Organyà por Real Decreto 614/2026, de 22 de julio, por el que se regula la concesión directa de subvenciones a entidades relacionadas con el patrimonio cultural y las bellas artes en el año 2026.",
+        "organismo": "MINISTERIO DE CULTURA",
+        "ccaa": "ESTADO",
+        "mrr": false,
+        "fecha_recepcion": "2026-12-11",
+        "fecha_inicio_solicitud": null,
+        "fecha_fin_solicitud": null,
+        "url_oficial": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/948261"
+    },
+    {
         "id": "948260",
         "titulo": "Subvención directa al Ayuntamiento de Banyoles por Real Decreto 614/2026, de 22 de julio, por el que se regula la concesión directa de subvenciones a entidades relacionadas con el patrimonio cultural y las bellas artes en el año 2026.",
         "organismo": "MINISTERIO DE CULTURA",
@@ -53,6 +218,39 @@
         "fecha_inicio_solicitud": null,
         "fecha_fin_solicitud": null,
         "url_oficial": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/948256"
+    },
+    {
+        "id": "948255",
+        "titulo": "CONVOCATORIA SUBVENCIONES 2027 FESTIVALES CULTURALES",
+        "organismo": "PRINCIPADO DE ASTURIAS",
+        "ccaa": "AUTONOMICA",
+        "mrr": false,
+        "fecha_recepcion": "2026-12-11",
+        "fecha_inicio_solicitud": null,
+        "fecha_fin_solicitud": null,
+        "url_oficial": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/948255"
+    },
+    {
+        "id": "948254",
+        "titulo": "CONVOCATORIA ANTICIPADA 2027 DE SUBVENCIONES A PARTICULARES, ASOCIACIONES Y FUNDACIONES PARA PROYECTOS CULTURALES",
+        "organismo": "PRINCIPADO DE ASTURIAS",
+        "ccaa": "AUTONOMICA",
+        "mrr": false,
+        "fecha_recepcion": "2026-12-11",
+        "fecha_inicio_solicitud": null,
+        "fecha_fin_solicitud": null,
+        "url_oficial": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/948254"
+    },
+    {
+        "id": "948253",
+        "titulo": "CONVOCATORIA ANTICIPADA SUBVENCIONES 2027 A LA CREACIÓN LITERARIA",
+        "organismo": "PRINCIPADO DE ASTURIAS",
+        "ccaa": "AUTONOMICA",
+        "mrr": false,
+        "fecha_recepcion": "2026-12-11",
+        "fecha_inicio_solicitud": null,
+        "fecha_fin_solicitud": null,
+        "url_oficial": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/948253"
     },
     {
         "id": "948252",
