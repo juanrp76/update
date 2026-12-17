@@ -1,5 +1,236 @@
 [
     {
+        "id": "949292",
+        "titulo": "SUBVENCIÓN DIRECTA TAMIB",
+        "organismo": "ILLES BALEARS",
+        "ccaa": "AUTONOMICA",
+        "mrr": false,
+        "fecha_recepcion": "2026-12-17",
+        "fecha_inicio_solicitud": null,
+        "fecha_fin_solicitud": null,
+        "url_oficial": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/949292"
+    },
+    {
+        "id": "949291",
+        "titulo": "Actuaciones de conservación de la biodiversidad en la Reserva de Biosfera de Menorca ejercicio 2026",
+        "organismo": "ILLES BALEARS",
+        "ccaa": "AUTONOMICA",
+        "mrr": false,
+        "fecha_recepcion": "2026-12-17",
+        "fecha_inicio_solicitud": null,
+        "fecha_fin_solicitud": null,
+        "url_oficial": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/949291"
+    },
+    {
+        "id": "949290",
+        "titulo": "Ajuda illencs privats de llibertat",
+        "organismo": "ILLES BALEARS",
+        "ccaa": "AUTONOMICA",
+        "mrr": false,
+        "fecha_recepcion": "2026-12-17",
+        "fecha_inicio_solicitud": null,
+        "fecha_fin_solicitud": null,
+        "url_oficial": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/949290"
+    },
+    {
+        "id": "949289",
+        "titulo": "Concesión de subvención nominativa El Brujirio año 2026.",
+        "organismo": "RIOTUERTO",
+        "ccaa": "LOCAL",
+        "mrr": false,
+        "fecha_recepcion": "2026-12-16",
+        "fecha_inicio_solicitud": null,
+        "fecha_fin_solicitud": null,
+        "url_oficial": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/949289"
+    },
+    {
+        "id": "949288",
+        "titulo": "IES AVELINA VALLADARES- CONVENIO SUBVENCION NOMINATIVA",
+        "organismo": "ESTRADA, A",
+        "ccaa": "LOCAL",
+        "mrr": false,
+        "fecha_recepcion": "2026-12-16",
+        "fecha_inicio_solicitud": null,
+        "fecha_fin_solicitud": null,
+        "url_oficial": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/949288"
+    },
+    {
+        "id": "949287",
+        "titulo": "Bases reguladoras del programa de ayudas económicas para la adquisición de regalos de Navidad 2026.",
+        "organismo": "ORTIGUEIRA",
+        "ccaa": "LOCAL",
+        "mrr": false,
+        "fecha_recepcion": "2026-12-16",
+        "fecha_inicio_solicitud": null,
+        "fecha_fin_solicitud": null,
+        "url_oficial": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/949287"
+    },
+    {
+        "id": "949286",
+        "titulo": "EXP. 9689/2026.- CONVOCATORIA PARA LA CONCESIÓN, EN RÉGIMEN DE CONCURRENCIA COMPETITIVA, DE LOS PREMIOS DEL X CERTAMEN LITERARIO JUVENIL \"VILLA DE ALMORADÍ\", ANUALIDAD 2026.",
+        "organismo": "ALMORADÍ",
+        "ccaa": "LOCAL",
+        "mrr": false,
+        "fecha_recepcion": "2026-12-16",
+        "fecha_inicio_solicitud": null,
+        "fecha_fin_solicitud": null,
+        "url_oficial": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/949286"
+    },
+    {
+        "id": "949285",
+        "titulo": "CEIP VILLAR PARAMA- CONVENIO SUBVENCION NOMINATIVA",
+        "organismo": "ESTRADA, A",
+        "ccaa": "LOCAL",
+        "mrr": false,
+        "fecha_recepcion": "2026-12-16",
+        "fecha_inicio_solicitud": null,
+        "fecha_fin_solicitud": null,
+        "url_oficial": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/949285"
+    },
+    {
+        "id": "949284",
+        "titulo": "AFA DO IES AVELINA VALLADARES_CONVENIO SUBENCION NOMINATIVA",
+        "organismo": "ESTRADA, A",
+        "ccaa": "LOCAL",
+        "mrr": false,
+        "fecha_recepcion": "2026-12-16",
+        "fecha_inicio_solicitud": null,
+        "fecha_fin_solicitud": null,
+        "url_oficial": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/949284"
+    },
+    {
+        "id": "949283",
+        "titulo": "SUBVENCIÓN A FONS CATALÀ DE COOPERACIÓ AL DESENVOLUPAMENT 2026",
+        "organismo": "SANTA MARIA DE PALAUTORDERA",
+        "ccaa": "LOCAL",
+        "mrr": false,
+        "fecha_recepcion": "2026-12-16",
+        "fecha_inicio_solicitud": null,
+        "fecha_fin_solicitud": null,
+        "url_oficial": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/949283"
+    },
+    {
+        "id": "949282",
+        "titulo": "Orden de Convocatoria Becas Excel. Acad. 26-27. MATRIC. EEAAs.",
+        "organismo": "COMUNIDAD DE MADRID",
+        "ccaa": "AUTONOMICA",
+        "mrr": false,
+        "fecha_recepcion": "2026-12-16",
+        "fecha_inicio_solicitud": null,
+        "fecha_fin_solicitud": null,
+        "url_oficial": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/949282"
+    },
+    {
+        "id": "949281",
+        "titulo": "Orden de Convocatoria Becas Excel. Acad. 26-27. MATRIC. Univ.",
+        "organismo": "COMUNIDAD DE MADRID",
+        "ccaa": "AUTONOMICA",
+        "mrr": false,
+        "fecha_recepcion": "2026-12-16",
+        "fecha_inicio_solicitud": null,
+        "fecha_fin_solicitud": null,
+        "url_oficial": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/949281"
+    },
+    {
+        "id": "949280",
+        "titulo": "Orden de Convocatoria de Becas de Excel. Acad. 26-27. INICIO. EEAAS.",
+        "organismo": "COMUNIDAD DE MADRID",
+        "ccaa": "AUTONOMICA",
+        "mrr": false,
+        "fecha_recepcion": "2026-12-16",
+        "fecha_inicio_solicitud": null,
+        "fecha_fin_solicitud": null,
+        "url_oficial": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/949280"
+    },
+    {
+        "id": "949279",
+        "titulo": "Orden de Convocatoria de Becas de Excel. Acad. 26-27. INICIO. Univ.",
+        "organismo": "COMUNIDAD DE MADRID",
+        "ccaa": "AUTONOMICA",
+        "mrr": false,
+        "fecha_recepcion": "2026-12-16",
+        "fecha_inicio_solicitud": null,
+        "fecha_fin_solicitud": null,
+        "url_oficial": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/949279"
+    },
+    {
+        "id": "949278",
+        "titulo": "ANPA A DEVESA DO CEIP CABADA VAZQUEZ- CONVENIO SUBVENCION NOMINATIVA",
+        "organismo": "ESTRADA, A",
+        "ccaa": "LOCAL",
+        "mrr": false,
+        "fecha_recepcion": "2026-12-16",
+        "fecha_inicio_solicitud": null,
+        "fecha_fin_solicitud": null,
+        "url_oficial": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/949278"
+    },
+    {
+        "id": "949277",
+        "titulo": "APROBACION DEL OTORGAMIENTO DE LA SUBVENCIÓN POR CONCESIÓN DIRECTA A LA ENTIDAD PRODUCTORES AUDIOVISUALES DE CATALUÑA",
+        "organismo": "SITGES",
+        "ccaa": "LOCAL",
+        "mrr": false,
+        "fecha_recepcion": "2026-12-16",
+        "fecha_inicio_solicitud": null,
+        "fecha_fin_solicitud": null,
+        "url_oficial": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/949277"
+    },
+    {
+        "id": "949276",
+        "titulo": "Convocatoria Pyme Global 2027 Visita feria Fruit Logistica Berlín (Alemania) para empresas de la demarcación de Almería",
+        "organismo": "CÁMARA DE COMERCIO DE ALMERÍA",
+        "ccaa": "OTROS",
+        "mrr": false,
+        "fecha_recepcion": "2026-12-16",
+        "fecha_inicio_solicitud": null,
+        "fecha_fin_solicitud": null,
+        "url_oficial": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/949276"
+    },
+    {
+        "id": "949275",
+        "titulo": "APROBACION DE LA SUBVENCIÓN POR CONCESIÓN DIRECTA NOMINATIVA EN EL CENTRO EXCURSIONISTA DE SITGES - AÑO 2026.",
+        "organismo": "SITGES",
+        "ccaa": "LOCAL",
+        "mrr": false,
+        "fecha_recepcion": "2026-12-16",
+        "fecha_inicio_solicitud": null,
+        "fecha_fin_solicitud": null,
+        "url_oficial": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/949275"
+    },
+    {
+        "id": "949274",
+        "titulo": "MUESTRA DE TEATRO DE CENTROS DOCENTES Y AFICIONADOS 2027 DE BENALMÁDENA",
+        "organismo": "BENALMÁDENA",
+        "ccaa": "LOCAL",
+        "mrr": false,
+        "fecha_recepcion": "2026-12-16",
+        "fecha_inicio_solicitud": null,
+        "fecha_fin_solicitud": null,
+        "url_oficial": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/949274"
+    },
+    {
+        "id": "949273",
+        "titulo": "Acuerdo de la Junta de Castilla y León, por el que se autoriza la concesión directa de una subvención a la Universidad de Valladolid.",
+        "organismo": "CASTILLA Y LEÓN",
+        "ccaa": "AUTONOMICA",
+        "mrr": false,
+        "fecha_recepcion": "2026-12-16",
+        "fecha_inicio_solicitud": null,
+        "fecha_fin_solicitud": null,
+        "url_oficial": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/949273"
+    },
+    {
+        "id": "949272",
+        "titulo": "Convenio 2026 subvención nominativa con la Cruz Roja Española de El Masnou, Alella y Teia (CDA, la Sitja)",
+        "organismo": "MASNOU, EL",
+        "ccaa": "LOCAL",
+        "mrr": false,
+        "fecha_recepcion": "2026-12-16",
+        "fecha_inicio_solicitud": null,
+        "fecha_fin_solicitud": null,
+        "url_oficial": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/949272"
+    },
+    {
         "id": "949271",
         "titulo": "Convenio de colaboración con la entidad colaboradora en gestión subvenciones calderas 2026",
         "organismo": "MADRID",
@@ -1485,17 +1716,6 @@
         "url_oficial": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/949134"
     },
     {
-        "id": "949133",
-        "titulo": "Decreto nº 304/2026, de 3 de diciembre, concesión directa de subvenciones a Comisiones Obreras de la Región de Murcia, para la colaboración de los trabajos preparatorios y estudios de planificación económica.",
-        "organismo": "REGIÓN DE MURCIA",
-        "ccaa": "AUTONOMICA",
-        "mrr": false,
-        "fecha_recepcion": "2026-12-16",
-        "fecha_inicio_solicitud": null,
-        "fecha_fin_solicitud": null,
-        "url_oficial": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/949133"
-    },
-    {
         "id": "949132",
         "titulo": "Acuerdo de la Junta de Gobierno Local de 22 de julio de 2026 por la que se aprueba una subvención nominativa al colegio Horta Vella",
         "organismo": "LA RÀPITA",
@@ -2022,17 +2242,6 @@
         "fecha_inicio_solicitud": null,
         "fecha_fin_solicitud": null,
         "url_oficial": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/949085"
-    },
-    {
-        "id": "949084",
-        "titulo": "Decreto nº 304/2026, de 3 de diciembre,  concesión directa de subvención a la Unión General de Trabajadores de Murcia, para la colaboración de los trabajos preparatorios.",
-        "organismo": "REGIÓN DE MURCIA",
-        "ccaa": "AUTONOMICA",
-        "mrr": false,
-        "fecha_recepcion": "2026-12-16",
-        "fecha_inicio_solicitud": null,
-        "fecha_fin_solicitud": null,
-        "url_oficial": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/949084"
     },
     {
         "id": "949083",
@@ -4181,7 +4390,7 @@
     },
     {
         "id": "948887",
-        "titulo": "Decreto nº 304/2026, de 3 de diciembre , concesión directa de subvenciones a la Confederación Regional de Organizaciones Empresariales de Murcia, para la colaboración de los trabajos preparatorios",
+        "titulo": "Decreto nº 304/2026, de 3 de diciembre , concesión directa de subvenciones a la CROEM, U.GT, y CC.OO de Murcia, para la colaboración con el PERM 2022-2027",
         "organismo": "REGIÓN DE MURCIA",
         "ccaa": "AUTONOMICA",
         "mrr": false,
@@ -310055,6 +310264,17 @@
         "fecha_inicio_solicitud": null,
         "fecha_fin_solicitud": null,
         "url_oficial": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/920313"
+    },
+    {
+        "id": "920312",
+        "titulo": "Convocatoria ayudas para sociedades anónimas deportivas aragonesas para la temporada deportiva 2025/2026",
+        "organismo": "ARAGÓN",
+        "ccaa": "AUTONOMICA",
+        "mrr": false,
+        "fecha_recepcion": "2026-07-20",
+        "fecha_inicio_solicitud": null,
+        "fecha_fin_solicitud": null,
+        "url_oficial": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/920312"
     },
     {
         "id": "920311",
