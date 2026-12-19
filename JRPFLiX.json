@@ -1,6 +1,6 @@
 {
-  "versionCode": 4,
-  "versionName": "1.4.0",
+  "versionCode": 5,
+  "versionName": "1.5.0",
   "downloadUrl": "https://www.jrpplayer.es/contador.php?app=flix&accion=descargar",
   "changelog": "- Si da error, bajarlo de https://www.jrpplayer.es\n - Nuevas Mejoras visuales y correcciones de errores."
 }
