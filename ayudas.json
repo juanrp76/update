@@ -1,5 +1,60 @@
 [
     {
+        "id": "950115",
+        "titulo": "CONVOCATORIA DE SUBVENCIONES DEL PROGRAMA BONO CONSUMO ORIHUELA 2026",
+        "organismo": "ORIHUELA",
+        "ccaa": "LOCAL",
+        "mrr": false,
+        "fecha_recepcion": "2026-12-19",
+        "fecha_inicio_solicitud": null,
+        "fecha_fin_solicitud": null,
+        "url_oficial": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/950115"
+    },
+    {
+        "id": "950114",
+        "titulo": "Convenio regulador de la concesión directa de una subvención nominativa a la Asociación Escuela de Música Secundino Esnaola para el curso 2026/2027",
+        "organismo": "ZUMARRAGA",
+        "ccaa": "LOCAL",
+        "mrr": false,
+        "fecha_recepcion": "2026-12-19",
+        "fecha_inicio_solicitud": null,
+        "fecha_fin_solicitud": null,
+        "url_oficial": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/950114"
+    },
+    {
+        "id": "950113",
+        "titulo": "Decreto del 23/07/2025, del Concello do Porriño, por el que se resuelve firmar un convenio y conceder una subvención de forma directa a Asociación de afectados por silicose “Osilice” 2025.",
+        "organismo": "PORRIÑO, O",
+        "ccaa": "LOCAL",
+        "mrr": false,
+        "fecha_recepcion": "2026-12-19",
+        "fecha_inicio_solicitud": null,
+        "fecha_fin_solicitud": null,
+        "url_oficial": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/950113"
+    },
+    {
+        "id": "950112",
+        "titulo": "Decreto del 06/03/2025, del Concello do Porriño, por el que se resuelve firmar un convenio y conceder una subvención de forma directa a Asociación Cultural Arela para gastos de la organización de la XXII edición del Festival de Cans de Curtametraxes 2025.",
+        "organismo": "PORRIÑO, O",
+        "ccaa": "LOCAL",
+        "mrr": false,
+        "fecha_recepcion": "2026-12-19",
+        "fecha_inicio_solicitud": null,
+        "fecha_fin_solicitud": null,
+        "url_oficial": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/950112"
+    },
+    {
+        "id": "950111",
+        "titulo": "CONVOCATORIA DE SUBVENCIONES DEL AYUNTAMIENTO DE HERRERA DEL DUQUE DESTINADAS A DEPORTISTAS DE ALTO RENDIMIENTO DEL MUNICIPIO.",
+        "organismo": "HERRERA DEL DUQUE",
+        "ccaa": "LOCAL",
+        "mrr": false,
+        "fecha_recepcion": "2026-12-19",
+        "fecha_inicio_solicitud": null,
+        "fecha_fin_solicitud": null,
+        "url_oficial": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/950111"
+    },
+    {
         "id": "950110",
         "titulo": "SUBVENCIÓN NOMINATIVA SPAIN BY TRAIN (CIUDADES AVE) 2026",
         "organismo": "ANDALUCÍA",
@@ -150533,6 +150588,17 @@
         "fecha_inicio_solicitud": null,
         "fecha_fin_solicitud": null,
         "url_oficial": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/936065"
+    },
+    {
+        "id": "936064",
+        "titulo": "Subvención del programa de auxiliares de conversación extranjeros. Curso 2026-2027",
+        "organismo": "CANTABRIA",
+        "ccaa": "AUTONOMICA",
+        "mrr": false,
+        "fecha_recepcion": "2026-10-19",
+        "fecha_inicio_solicitud": null,
+        "fecha_fin_solicitud": null,
+        "url_oficial": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/936064"
     },
     {
         "id": "936063",
