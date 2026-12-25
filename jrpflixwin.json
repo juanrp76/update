@@ -1,6 +1,6 @@
 {
-  "versionName": "1.3.25",
-  "versionCode": 1325,
+  "versionName": "1.3.30",
+  "versionCode": 1330,
   "downloadUrl": "https://www.jrpplayer.es/contador.php?app=fixwin&accion=descargar",
-  "changelog": "• Versión 1.3.25 con mejoras de estabilidad general, reproductor optimizado y correcciones de reproducción."
+  "changelog": "• Mejoras de estabilidad general, reproductor optimizado y correcciones de reproducción."
 }
