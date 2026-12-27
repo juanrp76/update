@@ -1,5 +1,60 @@
 [
     {
+        "id": "951865",
+        "titulo": "Decreto del 03/06/2025, del Concello do Porriño, por el que se resuelve aprobar un convenio y conceder una subvención de forma directa a la Asociación cultural Mosteiro Budiño para el desarrollo de su actividad cultural durante el año 2025.",
+        "organismo": "PORRIÑO, O",
+        "ccaa": "LOCAL",
+        "mrr": false,
+        "fecha_recepcion": "2026-12-26",
+        "fecha_inicio_solicitud": null,
+        "fecha_fin_solicitud": null,
+        "url_oficial": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/951865"
+    },
+    {
+        "id": "951864",
+        "titulo": "SUBV.NOM. MASTER REHABILITACION ARQUITECTONICA 2025/2026 UGR",
+        "organismo": "ANDALUCÍA",
+        "ccaa": "AUTONOMICA",
+        "mrr": false,
+        "fecha_recepcion": "2026-12-26",
+        "fecha_inicio_solicitud": null,
+        "fecha_fin_solicitud": null,
+        "url_oficial": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/951864"
+    },
+    {
+        "id": "951863",
+        "titulo": "SUBVENCION NOMINATIVA MASTER UGR CYTPA",
+        "organismo": "ANDALUCÍA",
+        "ccaa": "AUTONOMICA",
+        "mrr": false,
+        "fecha_recepcion": "2026-12-26",
+        "fecha_inicio_solicitud": null,
+        "fecha_fin_solicitud": null,
+        "url_oficial": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/951863"
+    },
+    {
+        "id": "951862",
+        "titulo": "SUBVENCION NOMINATIVA AYTO GRANADA- PORTADA FERIA",
+        "organismo": "ANDALUCÍA",
+        "ccaa": "AUTONOMICA",
+        "mrr": false,
+        "fecha_recepcion": "2026-12-26",
+        "fecha_inicio_solicitud": null,
+        "fecha_fin_solicitud": null,
+        "url_oficial": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/951862"
+    },
+    {
+        "id": "951861",
+        "titulo": "SUBVENCION NOMINATIVA AYTO. GRANADA - PASEO ROMAYLA",
+        "organismo": "ANDALUCÍA",
+        "ccaa": "AUTONOMICA",
+        "mrr": false,
+        "fecha_recepcion": "2026-12-26",
+        "fecha_inicio_solicitud": null,
+        "fecha_fin_solicitud": null,
+        "url_oficial": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatorias/951861"
+    },
+    {
         "id": "951860",
         "titulo": "CONCESIÓN SUBVENCIÓN DIRECTA NOMINATIVA COLEGIO NUESTRA SEÑORA DE LA VICTORIA HERMANAS FRCNAS DE LOS SAGRADOS CORAZONES - MEJORA EQUIPAMIENTO SONIDO 2026",
         "organismo": "ANTEQUERA",
