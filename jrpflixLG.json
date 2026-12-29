@@ -1,5 +1,5 @@
 {
-  "version": "1.9.0",
+  "version": "1.8.0",
   "url": "https://www.jrpplayer.es",
   "notes": "Mejoras en reproducción HLS y Debrid",
   "mandatory": false
