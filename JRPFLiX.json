@@ -1,6 +1,6 @@
 {
-  "versionCode": 18,
-  "versionName": "1.8.10",
+  "versionCode": 19,
+  "versionName": "1.8.11",
   "downloadUrl": "https://www.jrpplayer.es/contador.php?app=flix&accion=descargar",
-  "changelog": "- Si da error, bajalo de https://www.jrpplayer.es\n - Nuevas Mejoras visuales y correcciones de errores.\n - Corrección de Google Cast.\n - Corrección de Reprodución"
+  "changelog": "- Si da error, bajalo de https://www.jrpplayer.es\n - Nuevas Mejoras visuales y correcciones de errores.\n - Añadido Salto de introducción y Siguiente Capitulo.\n - Corrección de Reprodución"
 }
