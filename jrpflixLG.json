@@ -1,6 +1,6 @@
 {
-  "version": "1.8.9",
+  "version": "1.8.11",
   "url": "https://www.jrpplayer.es",
-  "notes": "Mejoras en reproducción HLS y Debrid",
+  "notes": "Mejoras en reproducción HLS y Debrid.\n - Añadido Saltar Introducción y Siguiente Capitulo",
   "mandatory": false
 }
